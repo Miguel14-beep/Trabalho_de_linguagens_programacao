@@ -1,0 +1,67 @@
+body{
+    background-color: black;
+}
+
+h1{
+    color: #fff;
+}
+
+p{
+    color: #fff;
+}
+
+ul{
+    color: #ffffff;
+}
+
+ol{
+    color: #ffffff;
+}
+
+form{
+    color: #ffffff;
+}
+
+
+.fran {
+  color: blue;
+}
+
+.ita {
+  color: green;
+}
+
+.ale {
+  color: red;
+}
+
+
+.fran + label {
+  color: blue;
+}
+
+.ita + label {
+  color: green;
+}
+
+.ale + label {
+  color: red;
+}
+
+#ma{
+    color:red ;
+}
+
+#la{
+    color: orange;
+}
+
+#ba{
+    color: yellow;
+}
+    
+#div1 {
+  font-family:Arial, Helvetica, sans-serif;
+  font-size: medium;
+  font-weight: bolder;
+}
